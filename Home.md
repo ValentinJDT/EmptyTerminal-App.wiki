@@ -22,3 +22,4 @@ By default, in app, you can :
 
 * [Create a plugin](https://github.com/ValentinJDT/EmptyTerminal-App/wiki/Addons#create-a-plugin)
 * [Create a command](https://github.com/ValentinJDT/EmptyTerminal-App/wiki/Addons#create-a-command)
+* [Build an addon](https://github.com/ValentinJDT/EmptyTerminal-App/wiki/Addons#build-an-addon)
