@@ -5,7 +5,7 @@ Make sure you have at least JDK 8. You can download it [here](https://adoptopenj
 Clone the project :
 `git clone https://github.com/ValentinJDT/EmptyTerminal-App.git`
 
-Check if you have at least jar dependencies EventAPI and API, but I update them when I push a new version.
+Check if you have the latest version of the EventAPI and API dependencies, but I update them when I push a new version.
 
 Congrats, you are ready to use it !
 
