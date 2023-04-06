@@ -1,6 +1,17 @@
-Before starting to make your own addon, install [this command](https://github.com/ValentinJDT/TemplateCommand-ETC/releases) in your terminal.
+# Install addons
+
+First, you need to [run the terminal](https://github.com/ValentinJDT/EmptyTerminal-App/wiki/Start-the-terminal).<br />
+It will create two folders:
+* commands
+* plugins
+
+Then, drag and drop your files in commands or plugins as you want.
+
+You can create your own plugins and commands diretories but find out by yourself!
 
 # Create a plugin
+
+Before starting to make your own addon, install [this command](https://github.com/ValentinJDT/TemplateCommand-ETC/releases) in your terminal.
 
 To create a plugin, execute this command: `template plugin ./`
 This command generates an empty project.
@@ -22,6 +33,8 @@ It's time to do any things you want !
 
 # Create a command
 
+Before starting to make your own addon, install [this command](https://github.com/ValentinJDT/TemplateCommand-ETC/releases) in your terminal.
+
 To create a plugin, execute this command: `template command ./`
 This command generates an empty project.
 
@@ -38,6 +51,7 @@ You can see three functions :
 * `override fun execute(args: List<String>)`: it's executed when command is found.
 
 It's time to do any things you want !
+
 
 # Build an addon
 
