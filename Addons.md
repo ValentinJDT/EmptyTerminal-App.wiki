@@ -13,8 +13,8 @@ You can add others properties but don't remove `main=<class>` otherwise your plu
 In `Plugin` class constructor, you can define the name of the plugin with "name" property (already set) and the description (optional).
 
 You can see two functions :
-* `onEnable`: it executed when the plugin is loaded.
-* `onDisable`: it executed when the plugin is unloaded.
+* `override fun onEnable()`: it executed when the plugin is loaded.
+* `override fun onDisable()`: it executed when the plugin is unloaded.
 
 These functions are optional.
 
@@ -33,9 +33,9 @@ You can add others properties but don't remove `main=<class>` otherwise your plu
 In `Command` class constructor, you can define the name of the command with "name" property (already set) and the description (optional).
 
 You can see three functions :
-* `onEnable()`: it's executed when the plugin is loaded. (optional)
-* `onDisable()`: it's executed when the plugin is unloaded. (optional)
-* `execute(args: List<String>)`: it's executed when command is found.
+* `override fun onEnable()`: it's executed when the plugin is loaded. (optional)
+* `override fun onDisable()`: it's executed when the plugin is unloaded. (optional)
+* `override fun execute(args: List<String>)`: it's executed when command is found.
 
 It's time to do any things you want !
 
