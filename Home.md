@@ -5,7 +5,7 @@ You can make your own feature in kotlin language :
 2. Commands
 
 By default, in app, you can :
-- Load / unload plugins
+- Load / unload addons
 - Use custom event system (looks like Spigot event system, `EventRegister.getInstance()`)
 - Create custom addons directory (`PluginLoader.createInstance<T>()` or `PluginLoader.getInstance<T>()`)
 - Get / change command error message (`App.commandUnknownMessage`)
