@@ -39,7 +39,7 @@ You can see three functions :
 
 It's time to do any things you want !
 
-# Build addon
+# Build an addon
 
 Use `gradlew build` and `gradlew jar`.
 The jar file is created in `build\libs`.
