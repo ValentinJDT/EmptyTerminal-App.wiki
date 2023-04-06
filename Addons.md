@@ -1,0 +1,45 @@
+Before starting to make your own addon, install [this command](https://github.com/ValentinJDT/TemplateCommand-ETC/releases) in your terminal.
+
+# Create a plugin
+
+To create a plugin, execute this command: `template plugin ./`
+This command generates an empty project.
+
+Your main class is in "src\main\kotlin\org\example\plugin". 
+You can rename the package but rename it too in `build.gradle.kts`.
+This main class is defined in `resources\plugin.properties`.
+You can add others properties but don't remove `main=<class>` otherwise your plugin will not load.
+
+In `Plugin` class constructor, you can define the name of the plugin with "name" property (already set) and the description (optional).
+
+You can see two functions :
+* `onEnable`: it executed when the plugin is loaded.
+* `onDisable`: it executed when the plugin is unloaded.
+
+These functions are optional.
+
+It's time to do any things you want !
+
+# Create a command
+
+To create a plugin, execute this command: `template command ./`
+This command generates an empty project.
+
+Your main class is in "src\main\kotlin\org\example\plugin\command". 
+You can rename the package but rename it too in `build.gradle.kts`.
+This main class is defined in `resources\plugin.properties`.
+You can add others properties but don't remove `main=<class>` otherwise your plugin will not load.
+
+In `Command` class constructor, you can define the name of the command with "name" property (already set) and the description (optional).
+
+You can see three functions :
+* `onEnable()`: it's executed when the plugin is loaded. (optional)
+* `onDisable()`: it's executed when the plugin is unloaded. (optional)
+* `execute(args: List<String>)`: it's executed when command is found.
+
+It's time to do any things you want !
+
+# Build addon
+
+Use `gradlew build` and `gradlew jar`.
+The jar file is created in `build\libs`.
