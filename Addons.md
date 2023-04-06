@@ -5,9 +5,9 @@ Before starting to make your own addon, install [this command](https://github.co
 To create a plugin, execute this command: `template plugin ./`
 This command generates an empty project.
 
-Your main class is in "src\main\kotlin\org\example\plugin". 
-You can rename the package but rename it too in `build.gradle.kts`.
-This main class is defined in `resources\plugin.properties`.
+Your main class is in "src\main\kotlin\org\example\plugin". <br/>
+You can rename the package but rename it too in `build.gradle.kts`.<br/>
+The main class is defined in `resources\plugin.properties`.<br/>
 You can add others properties but don't remove `main=<class>` otherwise your plugin will not load.
 
 In `Plugin` class constructor, you can define the name of the plugin with "name" property (already set) and the description (optional).
@@ -25,9 +25,9 @@ It's time to do any things you want !
 To create a plugin, execute this command: `template command ./`
 This command generates an empty project.
 
-Your main class is in "src\main\kotlin\org\example\plugin\command". 
-You can rename the package but rename it too in `build.gradle.kts`.
-This main class is defined in `resources\plugin.properties`.
+Your main class is in "src\main\kotlin\org\example\plugin\command". <br/>
+You can rename the package but rename it too in `build.gradle.kts`.<br/>
+The main class is defined in `resources\plugin.properties`.<br/>
 You can add others properties but don't remove `main=<class>` otherwise your plugin will not load.
 
 In `Command` class constructor, you can define the name of the command with "name" property (already set) and the description (optional).
