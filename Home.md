@@ -12,11 +12,11 @@ By default, in app, you can :
 - Get / change global working directory (<b>App.workingDir</b>)
 
 
-## Start
+## [Start the terminal](https://github.com/ValentinJDT/EmptyTerminal-App/wiki/Start-the-terminal)
 
-* Installation
-* Build
-* Deploy it
+* [Installation](https://github.com/ValentinJDT/EmptyTerminal-App/wiki/Start-the-terminal#installation)
+* [Build it](https://github.com/ValentinJDT/EmptyTerminal-App/wiki/Start-the-terminal#build)
+* [Deploy it](https://github.com/ValentinJDT/EmptyTerminal-App/wiki/Start-the-terminal#deploy-it)
 
 ## Addons
 
