@@ -18,7 +18,7 @@ By default, in app, you can :
 * [Build it](https://github.com/ValentinJDT/EmptyTerminal-App/wiki/Start-the-terminal#build)
 * [Deploy it](https://github.com/ValentinJDT/EmptyTerminal-App/wiki/Start-the-terminal#deploy-it)
 
-## Addons
+## [Addons](https://github.com/ValentinJDT/EmptyTerminal-App/wiki/Addons)
 
-* Create a plugin
-* Create a command
+* [Create a plugin](https://github.com/ValentinJDT/EmptyTerminal-App/wiki/Addons#create-a-plugin)
+* [Create a command](https://github.com/ValentinJDT/EmptyTerminal-App/wiki/Addons#create-a-command)
