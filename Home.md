@@ -7,9 +7,9 @@ You can make your own feature in kotlin language :
 By default, in app, you can :
 - Load / unload plugins
 - Use custom event system (looks like Spigot event system)
-- Create custom addons directory (maybe for sorting)
-- Get / change command error message (<b>App.commandUnknownMessage</b>)
-- Get / change global working directory (<b>App.workingDir</b>)
+- Create custom addons directory (**PluginLoader.createInstance<T>()** or **PluginLoader.getInstance<T>()**)
+- Get / change command error message (**App.commandUnknownMessage**)
+- Get / change global working directory (**App.workingDir**)
 
 
 ## [Start the terminal](https://github.com/ValentinJDT/EmptyTerminal-App/wiki/Start-the-terminal)
