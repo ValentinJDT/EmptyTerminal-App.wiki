@@ -11,7 +11,7 @@ By default, in app, you can :
 - Get / change command error message (`App.commandUnknownMessage`)
 - Get / change global working directory (`App.workingDir`)
 
-> _App::class_ is not included in API dependency. You need to import EmptyTerminal jar like ValLib jar.<br/>
+> _App::class_ is not included in ValLib dependency. You need to import EmptyTerminal jar like ValLib jar.<br/>
 
 ## [Start the terminal](https://github.com/ValentinJDT/EmptyTerminal-App/wiki/Start-the-terminal)
 
