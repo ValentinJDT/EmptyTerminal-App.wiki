@@ -11,8 +11,7 @@ By default, in app, you can :
 - Get / change command error message (`App.commandUnknownMessage`)
 - Get / change global working directory (`App.workingDir`)
 
-> _App::class_ and _PluginLoader::class_ are not included in API dependency. You need to import EmptyTerminal jar like API jar.<br/>
-> _EventRegiter::class_ is included in EmptyTerminal jar but you can import it from [EventAPI](https://github.com/ValentinJDT/EventAPI) jar.
+> _App::class_ is not included in API dependency. You need to import EmptyTerminal jar like ValLib jar.<br/>
 
 ## [Start the terminal](https://github.com/ValentinJDT/EmptyTerminal-App/wiki/Start-the-terminal)
 
