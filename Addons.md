@@ -1,0 +1,1 @@
+# This page has been moved in [ValLib wiki](https://github.com/ValentinJDT/ValLib/wiki/Addons).
